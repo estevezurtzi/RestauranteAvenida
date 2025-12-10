@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Avenida - Cocina gallega tradicional en Escairón</title>
+    <meta name="description" content="Restaurante familiar en Escairón con 59 años de historia. Cocina tradicional gallega con productos de nuestra huerta. Abierto todos los días hasta las 22:30.">
+    <meta name="keywords" content="restaurante, Escairón, comida gallega, cocido, tapas, terraza, música en directo">
+    
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Restaurante Avenida - Cocina gallega tradicional">
+    <meta property="og:description" content="Comida casera gallega con sabor a hogar. Desde hace casi 60 años en el corazón de Escairón.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ejemplo.com/restaurante-avenida-og.jpg">
+    <meta property="og:url" content="https://restauranteavenida.es">
+    
+    <!-- Estilos y fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --color-primary: #8B0000; /* Rojo vino */
+            --color-secondary: #556B2F; /* Verde oliva */
+            --color-accent: #D4A76A; /* Tono madera claro */
+            --color-light: #F5F1E8; /* Beige claro */
+            --color-dark: #2C2416; /* Marrón oscuro */
+            --color-white: #FFFFFF;
+            --color-gray: #6B6B6B;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --border-radius: 12px;
+            --box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            color: var(--color-dark);
+            line-height: 1.6;
+            background-color: var(--color-light);
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            color: var(--color-secondary);
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--color-primary);
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            color: var(--color-primary);
+        }
+        
+        p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        section {
+            padding: 5rem 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-title h2 {
+            display: inline-block;
+        }
+        
+        .section-title h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        /* Header y navegación */
+        header {
+            background-color: var(--color-white);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.2rem 1.5rem;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            color: var(--color-primary);
+            font-size: 1.8rem;
+        }
+        
+        .logo-text {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--color-dark);
+        }
+        
+        .logo-subtext {
+            font-size: 0.8rem;
+            color: var(--color-gray);
+            margin-top: -5px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--color-dark);
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 0.5rem 0;
+            position: relative;
+        }
+        
+        nav a:hover {
+            color: var(--color-primary);
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-primary);
+            transition: var(--transition);
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--color-dark);
+            cursor: pointer;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 0.9rem 1.8rem;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid var(--color-primary);
+            text-align: center;
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--color-primary);
+        }
+        
+        .cta-button.secondary {
+            background-color: var(--color-secondary);
+            border-color: var(--color-secondary);
+        }
+        
+        .cta-button.secondary:hover {
+            background-color: transparent;
+            color: var(--color-secondary);
+        }
+        
+        .cta-button.outline {
+            background-color: transparent;
+            color: var(--color-primary);
+        }
+        
+        .cta-button.outline:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding-top: 8rem;
+            padding-bottom: 5rem;
+            background: linear-gradient(rgba(44, 36, 22, 0.85), rgba(44, 36, 22, 0.8)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--color-white);
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 1.5rem;
+            color: var(--color-white);
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.9;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .hero .cta-button {
+            font-size: 1.1rem;
+            padding: 1rem 2.2rem;
+        }
+        
+        .hero .cta-button.outline {
+            color: var(--color-white);
+            border-color: var(--color-white);
+        }
+        
+        .hero .cta-button.outline:hover {
+            background-color: var(--color-white);
+            color: var(--color-dark);
+        }
+        
+        /* Quiénes somos */
+        .about {
+            background-color: var(--color-white);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .about-text h2 {
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.8rem;
+        }
+        
+        .feature i {
+            color: var(--color-primary);
+            font-size: 1.2rem;
+            margin-top: 0.2rem;
+        }
+        
+        .about-image {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Nuestra cocina */
+        .cuisine {
+            background-color: #F9F7F2;
+        }
+        
+        .cuisine-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 4rem;
+        }
+        
+        .specialties {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .specialty-card {
+            background-color: var(--color-white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+        
+        .specialty-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .specialty-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .specialty-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .specialty-card:hover .specialty-image img {
+            transform: scale(1.1);
+        }
+        
+        .specialty-content {
+            padding: 1.5rem;
+        }
+        
+        .specialty-content h3 {
+            margin-bottom: 0.8rem;
+        }
+        
+        /* Carta y Menú */
+        .menu {
+            background-color: var(--color-white);
+        }
+        
+        .menu-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+        
+        .menu-tab {
+            padding: 0.8rem 1.8rem;
+            background-color: transparent;
+            border: 2px solid var(--color-secondary);
+            color: var(--color-secondary);
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .menu-tab.active,
+        .menu-tab:hover {
+            background-color: var(--color-secondary);
+            color: var(--color-white);
+        }
+        
+        .menu-content {
+            display: none;
+        }
+        
+        .menu-content.active {
+            display: block;
+        }
+        
+        .menu-section {
+            margin-bottom: 3rem;
+        }
+        
+        .menu-section h3 {
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px dashed var(--color-accent);
+        }
+        
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        }
+        
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        
+        .menu-item-name {
+            font-weight: 600;
+        }
+        
+        .menu-item-desc {
+            color: var(--color-gray);
+            font-size: 0.9rem;
+            margin-top: 0.3rem;
+        }
+        
+        .menu-item-price {
+            font-weight: 700;
+            color: var(--color-primary);
+            white-space: nowrap;
+            margin-left: 1rem;
+        }
+        
+        .menu-highlight {
+            background-color: #F9F7F2;
+            border-radius: var(--border-radius);
+            padding: 2.5rem;
+            margin-top: 3rem;
+            text-align: center;
+            border: 2px solid var(--color-accent);
+        }
+        
+        /* Servicios */
+        .services {
+            background-color: #F9F7F2;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background-color: var(--color-white);
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            text-align: center;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .service-icon {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+        }
+        
+        /* Reseñas */
+        .reviews {
+            background-color: var(--color-white);
+        }
+        
+        .rating-overview {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+            background-color: #F9F7F2;
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .rating-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+        
+        .rating-stars {
+            color: #FFC107;
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .rating-count {
+            color: var(--color-gray);
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .review-card {
+            background-color: #F9F7F2;
+            border-radius: var(--border-radius);
+            padding: 2rem;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+        
+        .review-text::before {
+            content: '"';
+            font-size: 3rem;
+            color: var(--color-accent);
+            position: absolute;
+            top: -15px;
+            left: -10px;
+            font-family: serif;
+        }
+        
+        .review-author {
+            font-weight: 600;
+            color: var(--color-primary);
+        }
+        
+        /* Galería */
+        .gallery {
+            background-color: #F9F7F2;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        
+        .gallery-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            height: 250px;
+            position: relative;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(44, 36, 22, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        .gallery-overlay i {
+            color: var(--color-white);
+            font-size: 2rem;
+        }
+        
+        /* Información práctica */
+        .info {
+            background-color: var(--color-white);
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 3rem;
+        }
+        
+        .info-card {
+            background-color: #F9F7F2;
+            border-radius: var(--border-radius);
+            padding: 2rem;
+        }
+        
+        .info-card h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .info-card i {
+            color: var(--color-primary);
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .info-item i {
+            color: var(--color-secondary);
+            margin-top: 0.2rem;
+        }
+        
+        .map-container {
+            height: 300px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            margin-top: 1.5rem;
+        }
+        
+        /* Contacto */
+        .contact {
+            background-color: #F9F7F2;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        
+        .contact-form {
+            background-color: var(--color-white);
+            border-radius: var(--border-radius);
+            padding: 2.5rem;
+            box-shadow: var(--box-shadow);
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 0.9rem;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            transition: var(--transition);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 3px rgba(139, 0, 0, 0.1);
+        }
+        
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .contact-button {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 1.5rem;
+            background-color: var(--color-white);
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            color: var(--color-dark);
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid var(--color-primary);
+        }
+        
+        .contact-button:hover {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+        }
+        
+        .contact-button i {
+            font-size: 1.2rem;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--color-dark);
+            color: var(--color-white);
+            padding: 4rem 0 2rem;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .footer-logo .logo-text {
+            color: var(--color-white);
+        }
+        
+        .footer-logo .logo-subtext {
+            color: rgba(255, 255, 255, 0.7);
+        }
+        
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-top: 1rem;
+        }
+        
+        .footer-links h3,
+        .footer-contact h3 {
+            color: var(--color-white);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--color-accent);
+            padding-left: 5px;
+        }
+        
+        .footer-contact p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--color-white);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        .social-icon:hover {
+            background-color: var(--color-primary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .about-content,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-image {
+                order: -1;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero .cta-button {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            section {
+                padding: 3rem 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            nav ul {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--color-white);
+                flex-direction: column;
+                align-items: center;
+                padding: 2rem 0;
+                gap: 1.5rem;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: var(--transition);
+                pointer-events: none;
+            }
+            
+            nav ul.active {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+            
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-buttons {
+                flex-direction: column;
+            }
+            
+            .contact-button {
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .hero {
+                padding-top: 7rem;
+            }
+            
+            .specialties,
+            .services-grid,
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .menu-tabs {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .menu-tab {
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container header-container">
+            <a href="#inicio" class="logo">
+                <i class="fas fa-utensils logo-icon"></i>
+                <div>
+                    <div class="logo-text">Restaurante Avenida</div>
+                    <div class="logo-subtext">Escairón • Desde 1964</div>
+                </div>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul id="mainNav">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                    <li><a href="#nuestra-cocina">Nuestra Cocina</a></li>
+                    <li><a href="#carta">Carta</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <a href="#reservas" class="cta-button" style="display: none;">Reservar Mesa</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Comida casera gallega con sabor a hogar</h1>
+            <p>Desde hace casi 60 años en el corazón de Escairón</p>
+            <div class="hero-buttons">
+                <a href="#reservas" class="cta-button">Reservar mesa</a>
+                <a href="#carta" class="cta-button outline">Ver menú del día</a>
+                <a href="#informacion" class="cta-button outline">Cómo llegar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiénes Somos -->
+    <section class="about" id="quienes-somos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Quiénes Somos</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>59 años de tradición familiar</h2>
+                    <p>Restaurante Avenida es un negocio familiar dirigido por mujeres que lleva casi seis décadas sirviendo cocina tradicional gallega en Escairón. Nuestro compromiso con el trato cercano y el ambiente casero nos ha convertido en un referente en la zona.</p>
+                    <p>Creemos en la autenticidad, en cuidar cada detalle y en ofrecer una experiencia gastronómica que recuerde a las comidas en casa de la abuela. Utilizamos productos de nuestra propia huerta para garantizar la frescura y calidad en cada plato.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-seedling"></i>
+                            <div>
+                                <h4>Producto fresco</h4>
+                                <p>De nuestra huerta a tu mesa</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Ambiente familiar</h4>
+                                <p>Trato cercano y acogedor</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-history"></i>
+                            <div>
+                                <h4>59 años de historia</h4>
+                                <p>Tradición desde 1964</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <div>
+                                <h4>Espacio seguro</h4>
+                                <p>Amigable con la comunidad LGTBI+</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Interior acogedor del Restaurante Avenida">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nuestra Cocina -->
+    <section class="cuisine" id="nuestra-cocina">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestra Cocina</h2>
+            </div>
+            
+            <div class="cuisine-intro">
+                <p>Elaboramos platos tradicionales gallegos con ingredientes frescos de nuestra huerta y productos locales de temporada. Cada receta guarda el sabor auténtico de la cocina gallega de siempre.</p>
+            </div>
+            
+            <div class="specialties">
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Cocido gallego">
+                    </div>
+                    <div class="specialty-content">
+                        <h3>Cocido Gallego</h3>
+                        <p>Nuestro cocido dominical, abundante y de calidad, elaborado con ingredientes tradicionales y servido con el cariño de siempre.</p>
+                    </div>
+                </div>
+                
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1013&q=80" alt="Empanada gallega">
+                    </div>
+                    <div class="specialty-content">
+                        <h3>Empanada Gallega</h3>
+                        <p>Elaborada con masa casera y rellena de ingredientes frescos, siguiendo la receta tradicional de la abuela.</p>
+                    </div>
+                </div>
+                
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1021&q=80" alt="Postres caseros">
+                    </div>
+                    <div class="specialty-content">
+                        <h3>Postres Caseros</h3>
+                        <p>Tarta de almenda, filloas y otros postres tradicionales elaborados diariamente en nuestra cocina.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-highlight">
+                <h3>Producto de nuestra huerta</h3>
+                <p>Tomates, pimientos, lechugas y otras hortalizas cultivadas por nosotros, garantizando la máxima frescura y sabor en cada plato. Nuestra cocina cambia con las estaciones para ofrecer siempre lo mejor del momento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carta y Menú -->
+    <section class="menu" id="carta">
+        <div class="container">
+            <div class="section-title">
+                <h2>Carta y Menú del Día</h2>
+            </div>
+            
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-tab="menu-dia">Menú del Día</button>
+                <button class="menu-tab" data-tab="especialidades">Especialidades</button>
+                <button class="menu-tab" data-tab="postres">Postres</button>
+                <button class="menu-tab" data-tab="bebidas">Bebidas</button>
+            </div>
+            
+            <div class="menu-content active" id="menu-dia">
+                <div class="menu-section">
+                    <h3>Primeros Platos</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Lentejas tradicionales</div>
+                            <div class="menu-item-desc">Con verduras de la huerta y chorizo</div>
+                        </div>
+                        <div class="menu-item-price">Incluido</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Caldo gallego</div>
+                            <div class="menu-item-desc">Con grelos, patata y unto</div>
+                        </div>
+                        <div class="menu-item-price">Incluido</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Ensalada de la huerta</div>
+                            <div class="menu-item-desc">Con tomate, lechuga, cebolla y atún</div>
+                        </div>
+                        <div class="menu-item-price">Incluido</div>
+                    </div>
+                </div>
+                
+                <div class="menu-section">
+                    <h3>Segundos Platos</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Ternera gallega</div>
+                            <div class="menu-item-desc">Con patatas panaderas</div>
+                        </div>
+                        <div class="menu-item-price">Incluido</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Merluza a la gallega</div>
+                            <div class="menu-item-desc">Con patatas y pimientos</div>
+                        </div>
+                        <div class="menu-item-price">Incluido</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Croquetas caseras</div>
+                            <div class="menu-item-desc">De jamón o de marisco</div>
+                        </div>
+                        <div class="menu-item-price">Incluido</div>
+                    </div>
+                </div>
+                
+                <div class="menu-highlight">
+                    <h3>Menú del Día: 10-20 €</h3>
+                    <p>Incluye primer plato, segundo plato, postre casero, pan y bebida. Precio según día y platos seleccionados.</p>
+                    <p>Disponible de lunes a domingo en horario de comidas.</p>
+                </div>
+            </div>
+            
+            <div class="menu-content" id="especialidades">
+                <div class="menu-section">
+                    <h3>Platos Tradicionales</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Cocido gallego completo</div>
+                            <div class="menu-item-desc">Servido los domingos, abundante y de calidad</div>
+                        </div>
+                        <div class="menu-item-price">15 €</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Lacón con grelos</div>
+                            <div class="menu-item-desc">Plato tradicional de temporada</div>
+                        </div>
+                        <div class="menu-item-price">14 €</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Pulpo a la gallega</div>
+                            <div class="menu-item-desc">Con pimentón y aceite de oliva</div>
+                        </div>
+                        <div class="menu-item-price">16 €</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-content" id="postres">
+                <div class="menu-section">
+                    <h3>Postres Caseros</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Tarta de almendra</div>
+                            <div class="menu-item-desc">Elaborada con almendra molida</div>
+                        </div>
+                        <div class="menu-item-price">4 €</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Filloas</div>
+                            <div class="menu-item-desc">Tradicionales, con miel o crema</div>
+                        </div>
+                        <div class="menu-item-price">3.5 €</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Orujo café casero</div>
+                            <div class="menu-item-desc">Elaborado con nuestro propio orujo</div>
+                        </div>
+                        <div class="menu-item-price">2.5 €</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-content" id="bebidas">
+                <div class="menu-section">
+                    <h3>Vinos</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Vino Mencía Ribeira Sacra</div>
+                            <div class="menu-item-desc">Botella 75cl</div>
+                        </div>
+                        <div class="menu-item-price">12 €</div>
+                    </div>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Vino de la casa</div>
+                            <div class="menu-item-desc">Copa o jarra</div>
+                        </div>
+                        <div class="menu-item-price">Desde 2 €</div>
+                    </div>
+                </div>
+                
+                <div class="menu-section">
+                    <h3>Cervezas</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Cervezas artesanas gallegas</div>
+                            <div class="menu-item-desc">Variedad de estilos y marcas</div>
+                        </div>
+                        <div class="menu-item-price">Desde 3 €</div>
+                    </div>
+                </div>
+                
+                <div class="menu-section">
+                    <h3>Cafés y Otros</h3>
+                    <div class="menu-item">
+                        <div>
+                            <div class="menu-item-name">Excelente café</div>
+                            <div class="menu-item-desc">Reconocido por nuestros clientes</div>
+                        </div>
+                        <div class="menu-item-price">1.5 €</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-title">
+                <h2>Servicios</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Comer en el local</h3>
+                    <p>Disfruta de nuestra cocina en un ambiente acogedor y familiar con chimenea en invierno.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Terraza exterior</h3>
+                    <p>Nuestra terraza es perfecta para disfrutar de las comidas en días soleados.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Para llevar</h3>
+                    <p>Lleva nuestra comida casera a tu hogar. También disponible en plataformas de entrega.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3>Música en directo</h3>
+                    <p>Conciertos en nuestra sala privada. Consulta nuestra programación.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Catering para eventos</h3>
+                    <p>Servicio de catering para bodas, comuniones y celebraciones familiares.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Desayunos y brunch</h3>
+                    <p>Empieza el día con nuestro desayuno completo o brunch los fines de semana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-title">
+                <h2>Opiniones de Clientes</h2>
+            </div>
+            
+            <div class="rating-overview">
+                <div class="rating-number">4.3</div>
+                <div>
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <div class="rating-count">Basado en 164 reseñas</div>
+                </div>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-text">
+                        Comida casera espectacular. Las lentejas son las mejores que he probado, y el cocido dominical es abundante y de calidad. Te hace sentir como en casa de la abuela.
+                    </div>
+                    <div class="review-author">María G., cliente habitual</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-text">
+                        Trato excelente y familiar. Los postres caseros son increíbles, especialmente la tarta de almendra. Producto de su propia huerta que se nota en el sabor.
+                    </div>
+                    <div class="review-author">Carlos R., visitante frecuente</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-text">
+                        Precios acordes y buena relación calidad-precio. Las croquetas caseras de marisco son memorables. Ambiente acogedor y servicio rápido. Recomendado por guías locales.
+                    </div>
+                    <div class="review-author">Ana S., turista</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-text">
+                        Lugar con encanto donde muchas familias y grupos disfrutan de auténtica comida gallega. La sala de conciertos es un añadido especial. Perfecto para celebraciones.
+                    </div>
+                    <div class="review-author">Roberto L., cliente de catering</div>
+                </div>
+            </div>
+            
+            <div class="menu-highlight" style="margin-top: 3rem;">
+                <h3>Transparencia y mejora continua</h3>
+                <p>Valoramos todas las opiniones de nuestros clientes. Trabajamos cada día para mejorar nuestros servicios, ajustar raciones según feedback y mantener la calidad que nos caracteriza desde 1964.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="gallery">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galería</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Interior del restaurante">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554679665-f5537f187268?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Platos tradicionales">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Terraza exterior">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Sala de conciertos">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información Práctica -->
+    <section class="info" id="informacion">
+        <div class="container">
+            <div class="section-title">
+                <h2>Información Práctica</h2>
+            </div>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Ubicación</h3>
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div>Av. Buenos Aires, 7, 27540 Vilasante, Escairón, Lugo</div>
+                    </div>
+                    
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2945.207280653343!2d-7.647849223442369!3d42.42433813449428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd2ff57e6d7dde41%3A0x403d2782d2a6d6a!2sAv.%20Buenos%20Aires%2C%207%2C%2027540%20Vilasante%2C%20Lugo!5e0!3m2!1ses!2ses!4v1688991928942!5m2!1ses!2ses" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    
+                    <a href="https://goo.gl/maps/H9M6H5VilasanteSaviñao" class="cta-button" style="margin-top: 1.5rem; display: inline-block;">Cómo llegar</a>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-clock"></i> Horario</h3>
+                    <div class="info-item">
+                        <i class="fas fa-calendar-day"></i>
+                        <div>Abierto todos los días hasta las 22:30</div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-sun"></i>
+                        <div>Desayunos: 8:00 - 12:00</div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-utensils"></i>
+                        <div>Comidas: 13:00 - 16:00</div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-moon"></i>
+                        <div>Cenas: 20:00 - 22:30</div>
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-info-circle"></i> Más información</h3>
+                    <div class="info-item">
+                        <i class="fas fa-wheelchair"></i>
+                        <div>Acceso para sillas de ruedas, aseo adaptado y asientos adaptados</div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-car"></i>
+                        <div>Aparcamiento gratuito en la calle</div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-credit-card"></i>
+                        <div>Métodos de pago: NFC, tarjeta crédito, tarjeta débito</div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-euro-sign"></i>
+                        <div>Precio medio: 10-20 €</div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>Teléfono: 982 45 21 41</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contacto y Reservas</h2>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-form" id="reservas">
+                    <h3>Reserva tu mesa</h3>
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo *</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Teléfono *</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="date">Fecha *</label>
+                            <input type="date" id="date" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="time">Hora *</label>
+                            <input type="time" id="time" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="guests">Número de personas *</label>
+                            <select id="guests" class="form-control" required>
+                                <option value="">Selecciona...</option>
+                                <option value="1">1 persona</option>
+                                <option value="2">2 personas</option>
+                                <option value="3">3 personas</option>
+                                <option value="4">4 personas</option>
+                                <option value="5">5-6 personas</option>
+                                <option value="6">7-8 personas</option>
+                                <option value="more">Más de 8 personas</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Notas adicionales</label>
+                            <textarea id="message" class="form-control" rows="3"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cta-button">Enviar reserva</button>
+                    </form>
+                </div>
+                
+                <div>
+                    <h3>Otros medios de contacto</h3>
+                    <p>Puedes contactarnos por teléfono, visitarnos directamente o usar cualquiera de estos métodos:</p>
+                    
+                    <div class="contact-buttons">
+                        <a href="tel:+34982452141" class="contact-button">
+                            <i class="fas fa-phone"></i>
+                            Llamar ahora
+                        </a>
+                        
+                        <a href="https://wa.me/34982452141" class="contact-button">
+                            <i class="fab fa-whatsapp"></i>
+                            WhatsApp
+                        </a>
+                        
+                        <a href="mailto:info@restauranteavenida.es" class="contact-button">
+                            <i class="fas fa-envelope"></i>
+                            Email
+                        </a>
+                    </div>
+                    
+                    <div style="margin-top: 3rem;">
+                        <h3>Visítanos</h3>
+                        <p>Te esperamos en nuestro local en Escairón para ofrecerte una experiencia gastronómica auténtica y un trato familiar que te hará sentir como en casa.</p>
+                        
+                        <div class="info-item" style="margin-top: 1.5rem;">
+                            <i class="fas fa-users"></i>
+                            <div><strong>Ideal para:</strong> Familias, grupos, turistas y cualquier persona que busque comida casera gallega auténtica.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <a href="#inicio" class="logo">
+                            <i class="fas fa-utensils logo-icon"></i>
+                            <div>
+                                <div class="logo-text">Restaurante Avenida</div>
+                                <div class="logo-subtext">Escairón • Desde 1964</div>
+                            </div>
+                        </a>
+                    </div>
+                    <p>Restaurante familiar con 59 años de historia, ofreciendo cocina tradicional gallega con productos de nuestra huerta en un ambiente acogedor y cercano.</p>
+                    
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-tripadvisor"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#quienes-somos">Quiénes Somos</a></li>
+                        <li><a href="#nuestra-cocina">Nuestra Cocina</a></li>
+                        <li><a href="#carta">Carta y Menú</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Buenos Aires, 7, Escairón, Lugo</p>
+                    <p><i class="fas fa-phone"></i> 982 45 21 41</p>
+                    <p><i class="fas fa-clock"></i> Abierto todos los días hasta las 22:30</p>
+                    <p><i class="fas fa-euro-sign"></i> Precio medio: 10-20 €</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Restaurante Avenida. Todos los derechos reservados.</p>
+                <p>Negocio familiar dirigido por mujeres • Accesible • Espacio seguro para tod@s</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Menú móvil
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Cerrar menú al hacer clic en un enlace
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Tabs del menú
+        const menuTabs = document.querySelectorAll('.menu-tab');
+        const menuContents = document.querySelectorAll('.menu-content');
+        
+        menuTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remover clase active de todas las pestañas
+                menuTabs.forEach(t => t.classList.remove('active'));
+                // Añadir clase active a la pestaña clickeada
+                tab.classList.add('active');
+                
+                // Ocultar todos los contenidos
+                menuContents.forEach(content => content.classList.remove('active'));
+                
+                // Mostrar el contenido correspondiente
+                const tabId = tab.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+        
+        // Formulario de reserva
+        const reservationForm = document.getElementById('reservationForm');
+        
+        if (reservationForm) {
+            reservationForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Validación básica
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const date = document.getElementById('date').value;
+                const time = document.getElementById('time').value;
+                const guests = document.getElementById('guests').value;
+                
+                if (!name || !phone || !date || !time || !guests) {
+                    alert('Por favor, completa todos los campos obligatorios (*)');
+                    return;
+                }
+                
+                // Simulación de envío
+                alert('¡Gracias por tu reserva! Te contactaremos pronto para confirmarla.');
+                reservationForm.reset();
+                
+                // En un caso real, aquí se enviarían los datos al servidor
+                // fetch('/api/reservations', { method: 'POST', body: new FormData(reservationForm) })
+            });
+        }
+        
+        // Configurar fecha mínima para reservas (hoy)
+        const today = new Date().toISOString().split('T')[0];
+        const dateInput = document.getElementById('date');
+        if (dateInput) {
+            dateInput.min = today;
+        }
+        
+        // Smooth scroll para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Actualizar año en el copyright
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElement = document.querySelector('.copyright p');
+            if (yearElement) {
+                yearElement.innerHTML = yearElement.innerHTML.replace('2023', new Date().getFullYear());
+            }
+        });
+    </script>
+</body>
+</html>
